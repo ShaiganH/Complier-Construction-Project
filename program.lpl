@@ -1,0 +1,49 @@
+
+
+nava_kam shuru_kar()
+{
+    pura_number ginti1 = -12;
+    pura_number ginti_2 = 3;
+    adha_number ginti_3 = 123.33;
+    adha_number ginti_4 = -3.1E-3;
+
+    dass("Start kar rahe aan...\n");
+
+    jay (ginti1 < ginti_2)
+    {
+        
+        dass("First number chhota ae");
+    }
+
+
+    nahi_te
+    {
+        dass("Doosra number chhota ae");
+    }
+
+
+    pura_number 9x = 50;       
+
+    dass('Z');                 
+    dass('AB');                
+    x@@y = 20;                 
+    pura_number temp@ = 100;   
+
+    jado_tak (ginti1 < 0)
+    {
+        ginti1 = ginti1 + 1;
+        dass("Incrementing...");
+        
+        iffy(x)               
+        {
+            dass("Random text");
+
+
+        }
+    }
+
+    wapis -1;
+
+
+    mukao;
+}
